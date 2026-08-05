@@ -1,0 +1,5 @@
+"mechanism","method","mean_absolute_error"
+"MCAR","Complete-case",0.0168600847502445
+"MCAR","Multiple imputation",0.0353519845220649
+"MAR","Complete-case",0.0203538238497028
+"MAR","Multiple imputation",0.0309221290753918
